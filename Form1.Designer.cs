@@ -34,52 +34,57 @@
             txtPass = new TextBox();
             btnLogin = new Button();
             dgvPublic = new DataGridView();
-            dgvProtected = new DataGridView();
-            pictureBoxPublic = new PictureBox();
-            btnCargarDatos = new Button();
-            button2 = new Button();
+            pictureBox = new PictureBox();
+            txtNombre = new TextBox();
+            txtEstado = new TextBox();
+            txtEspecie = new TextBox();
+            txtGenero = new TextBox();
+            txtID = new TextBox();
+            btnBuscar = new Button();
             ((System.ComponentModel.ISupportInitialize)dgvPublic).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dgvProtected).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxPublic).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox).BeginInit();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(12, 18);
+            label1.Location = new Point(14, 24);
             label1.Name = "label1";
-            label1.Size = new Size(53, 15);
+            label1.Size = new Size(66, 20);
             label1.TabIndex = 0;
             label1.Text = "Usuario :";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(12, 51);
+            label2.Location = new Point(14, 68);
             label2.Name = "label2";
-            label2.Size = new Size(73, 15);
+            label2.Size = new Size(90, 20);
             label2.TabIndex = 1;
             label2.Text = "Contraseña :";
             // 
             // txtUser
             // 
-            txtUser.Location = new Point(91, 10);
+            txtUser.Location = new Point(104, 13);
+            txtUser.Margin = new Padding(3, 4, 3, 4);
             txtUser.Name = "txtUser";
-            txtUser.Size = new Size(100, 23);
+            txtUser.Size = new Size(114, 27);
             txtUser.TabIndex = 2;
             // 
             // txtPass
             // 
-            txtPass.Location = new Point(91, 43);
+            txtPass.Location = new Point(104, 57);
+            txtPass.Margin = new Padding(3, 4, 3, 4);
             txtPass.Name = "txtPass";
-            txtPass.Size = new Size(100, 23);
+            txtPass.Size = new Size(114, 27);
             txtPass.TabIndex = 3;
             // 
             // btnLogin
             // 
-            btnLogin.Location = new Point(74, 88);
+            btnLogin.Location = new Point(85, 117);
+            btnLogin.Margin = new Padding(3, 4, 3, 4);
             btnLogin.Name = "btnLogin";
-            btnLogin.Size = new Size(117, 22);
+            btnLogin.Size = new Size(134, 29);
             btnLogin.TabIndex = 4;
             btnLogin.Text = "Iniciar sesión";
             btnLogin.UseVisualStyleBackColor = true;
@@ -88,67 +93,94 @@
             // dgvPublic
             // 
             dgvPublic.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvPublic.Location = new Point(224, 10);
+            dgvPublic.Location = new Point(256, 13);
+            dgvPublic.Margin = new Padding(3, 4, 3, 4);
             dgvPublic.Name = "dgvPublic";
-            dgvPublic.Size = new Size(564, 116);
+            dgvPublic.RowHeadersWidth = 51;
+            dgvPublic.Size = new Size(645, 155);
             dgvPublic.TabIndex = 5;
+            dgvPublic.CellClick += dgvPublic_CellClick;
             dgvPublic.CellContentClick += dgvPublic_CellContentClick;
             // 
-            // dgvProtected
+            // pictureBox
             // 
-            dgvProtected.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvProtected.Location = new Point(224, 151);
-            dgvProtected.Name = "dgvProtected";
-            dgvProtected.Size = new Size(564, 114);
-            dgvProtected.TabIndex = 6;
+            pictureBox.Location = new Point(546, 221);
+            pictureBox.Margin = new Padding(3, 4, 3, 4);
+            pictureBox.Name = "pictureBox";
+            pictureBox.Size = new Size(294, 189);
+            pictureBox.TabIndex = 7;
+            pictureBox.TabStop = false;
             // 
-            // pictureBoxPublic
+            // txtNombre
             // 
-            pictureBoxPublic.Location = new Point(539, 296);
-            pictureBoxPublic.Name = "pictureBoxPublic";
-            pictureBoxPublic.Size = new Size(227, 108);
-            pictureBoxPublic.TabIndex = 7;
-            pictureBoxPublic.TabStop = false;
+            txtNombre.Location = new Point(324, 254);
+            txtNombre.Name = "txtNombre";
+            txtNombre.Size = new Size(125, 27);
+            txtNombre.TabIndex = 10;
             // 
-            // btnCargarDatos
+            // txtEstado
             // 
-            btnCargarDatos.Location = new Point(74, 151);
-            btnCargarDatos.Name = "btnCargarDatos";
-            btnCargarDatos.Size = new Size(117, 20);
-            btnCargarDatos.TabIndex = 8;
-            btnCargarDatos.Text = "Mostrar";
-            btnCargarDatos.UseVisualStyleBackColor = true;
+            txtEstado.Location = new Point(324, 308);
+            txtEstado.Name = "txtEstado";
+            txtEstado.Size = new Size(125, 27);
+            txtEstado.TabIndex = 11;
             // 
-            // button2
+            // txtEspecie
             // 
-            button2.Location = new Point(74, 197);
-            button2.Name = "button2";
-            button2.Size = new Size(117, 22);
-            button2.TabIndex = 9;
-            button2.Text = "button2";
-            button2.UseVisualStyleBackColor = true;
+            txtEspecie.Location = new Point(324, 363);
+            txtEspecie.Name = "txtEspecie";
+            txtEspecie.Size = new Size(125, 27);
+            txtEspecie.TabIndex = 12;
+            // 
+            // txtGenero
+            // 
+            txtGenero.Location = new Point(324, 416);
+            txtGenero.Name = "txtGenero";
+            txtGenero.Size = new Size(125, 27);
+            txtGenero.TabIndex = 13;
+            // 
+            // txtID
+            // 
+            txtID.Location = new Point(324, 201);
+            txtID.Name = "txtID";
+            txtID.Size = new Size(125, 27);
+            txtID.TabIndex = 14;
+            // 
+            // btnBuscar
+            // 
+            btnBuscar.Location = new Point(85, 201);
+            btnBuscar.Margin = new Padding(3, 4, 3, 4);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(134, 29);
+            btnBuscar.TabIndex = 15;
+            btnBuscar.Text = "Buscar ID";
+            btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Click += btnBuscar_Click;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(button2);
-            Controls.Add(btnCargarDatos);
-            Controls.Add(pictureBoxPublic);
-            Controls.Add(dgvProtected);
+            ClientSize = new Size(914, 600);
+            Controls.Add(btnBuscar);
+            Controls.Add(txtID);
+            Controls.Add(txtGenero);
+            Controls.Add(txtEspecie);
+            Controls.Add(txtEstado);
+            Controls.Add(txtNombre);
+            Controls.Add(pictureBox);
             Controls.Add(dgvPublic);
             Controls.Add(btnLogin);
             Controls.Add(txtPass);
             Controls.Add(txtUser);
             Controls.Add(label2);
             Controls.Add(label1);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)dgvPublic).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dgvProtected).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxPublic).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -161,9 +193,12 @@
         private TextBox txtPass;
         private Button btnLogin;
         private DataGridView dgvPublic;
-        private DataGridView dgvProtected;
-        private PictureBox pictureBoxPublic;
-        private Button btnCargarDatos;
-        private Button button2;
+        private PictureBox pictureBox;
+        private TextBox txtNombre;
+        private TextBox txtEstado;
+        private TextBox txtEspecie;
+        private TextBox txtGenero;
+        private TextBox txtID;
+        private Button btnBuscar;
     }
 }
